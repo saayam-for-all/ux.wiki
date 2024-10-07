@@ -11,5 +11,4 @@ Note: If any changes needed please revert
 | Request detail Assignee | - |![Request Deatil -count](https://github.com/user-attachments/assets/d3226db2-0371-4a1b-b14d-ad02e75522a0)|
 | Request detail Assignee loading | - |![Request Deatil -lod](https://github.com/user-attachments/assets/f259e12a-159c-45a4-9faf-c6ac63358e42)|
 | Request detail Assignes | - |![Request Deatil- volu (1)](https://github.com/user-attachments/assets/385aa154-2c0b-41a3-9eb8-e62f1e526997)|
-| Request detail Edit | - |![Request Deatil -Edit](https://github.com/user-attachments/assets/15e1c9af-ad5d-46cb-a98d-04eb74a42f59)
-![Request Deatil -Edit (1)](https://github.com/user-attachments/assets/0a8f1f7b-12dd-4c8d-9cc1-5b3e0c043531)|
+| Request detail Edit | - |![Request Deatil -Edit](https://github.com/user-attachments/assets/15e1c9af-ad5d-46cb-a98d-04eb74a42f59)![Request Deatil -Edit (1)](https://github.com/user-attachments/assets/0a8f1f7b-12dd-4c8d-9cc1-5b3e0c043531)|
