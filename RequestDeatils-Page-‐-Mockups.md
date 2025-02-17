@@ -5,7 +5,7 @@ Note: If any changes needed please revert
 ### Request detail
 | Page Name | Mobile Screens | Web Screens |
 | --- | --- | --- |
-| Request Details Proposed and Mobile Screen Implementation  |  Proposed <img src="https://github.com/user-attachments/assets/f8076480-bac0-448d-864c-5604bb9b65ab" height="500" width="800">  | <img src="https://github.com/user-attachments/assets/f4beacae-e6b2-4ae9-8eda-5417a5de5f14" width="300">  |
+| Request Details Proposed and Mobile Screen Implementation  |  Proposed <img src="https://github.com/user-attachments/assets/f8076480-bac0-448d-864c-5604bb9b65ab" height="500" width="1200">  | <img src="https://github.com/user-attachments/assets/f4beacae-e6b2-4ae9-8eda-5417a5de5f14" width="300">  |
 | Request detail Home | - |![Request Deatil - home](https://github.com/user-attachments/assets/7b568f65-8a4f-46f9-a70c-0bcd568aba5c)|
 | Request detail Description | - |![Request Deatil-descr](https://github.com/user-attachments/assets/404fa99d-9559-4944-ae78-eb75641be053)|
 | Request detail Comments | - |![Request Deatil- comment](https://github.com/user-attachments/assets/9541ec9a-1d98-484a-8dc9-f96303e2d40d)|
