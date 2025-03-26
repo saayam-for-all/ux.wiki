@@ -8,7 +8,7 @@ Guidelines for Documentation:
 
 Date & Time: Tuesday (BiWeekly) - 2 PM PST - Pacific Time (USA)
 
-Attendees: Rao K Bhethanabotla, Meghana Karri, Shrushti Gawade, Ashika
+Attendees: Meghana Karri, Shrushti Gawade, Sourabh, Akshata and Sakshi
 
 Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
