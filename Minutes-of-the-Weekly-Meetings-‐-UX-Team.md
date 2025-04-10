@@ -19,7 +19,7 @@ This section documents the UX team’s work, design decisions, and collaboration
 ### Attendees:  
 
 - Shrushti Gawade
-- Meghana Karri
+-  Meghana Karri
 - Sourabh
 - Akshata
 - Sakshi
@@ -41,7 +41,7 @@ Reviewed the project tracker, updated outstanding issues, and accurately categor
 ### Attendees:  
 
 - Shrushti Gawade
-- Meghana Karri
+-  Meghana Karri
 
 
 ### Topics Discussed:  
