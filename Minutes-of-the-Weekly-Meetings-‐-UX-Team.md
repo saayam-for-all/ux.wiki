@@ -1,7 +1,7 @@
 # Welcome to the Project UX Team Wiki!  
 
 **Purpose:** 
-This section is dedicated to documenting the ongoing work, discussions, and design decisions of the UX team. It acts as a central resource for tracking research findings, wireframe updates, usability test outcomes, and progress on the shared design system. It also highlights key collaboration points between UX, product, and engineering teams. The purpose of this page is to ensure alignment, promote transparency, and uphold a consistent, user-centered approach throughout the project lifecycle. It serves as a living document for reference, reflection, and future planning.
+This section documents the UX team’s work, design decisions, and collaboration with product and engineering. It tracks research insights, wireframe updates, usability tests, and design system progress—promoting transparency, alignment, and a user-centered approach throughout the project.
  
 ---
  
