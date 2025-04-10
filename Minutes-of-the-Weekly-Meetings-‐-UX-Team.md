@@ -31,3 +31,19 @@ Reviewed the project tracker, updated outstanding issues, and accurately categor
  
 </details>
  
+<details>
+<summary>Meeting - 04/09/2025</summary>
+ 
+ 
+### Attendees:  
+-  Meghana Karri
+- Shrushti Gawade
+
+
+### Topics Discussed:  
+We will begin tracking team-specific tasks on a weekly basis, including both tasks completed in the previous week and those completed in the current week. This will help us monitor progress and better understand the time taken to complete each task.
+Discussed allocation of the mobile mockup tasks to new volunteers to ensure balanced workload distribution and onboarding into active design efforts.
+
+- **Challenges/Blockers:** No blockers reported. The team is focused on working on the mobile mockups.
+ 
+</details>
