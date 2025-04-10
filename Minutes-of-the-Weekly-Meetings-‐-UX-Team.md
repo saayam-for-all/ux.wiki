@@ -17,6 +17,7 @@ This section documents the UX team’s work, design decisions, and collaboration
 
  
 ### Attendees:  
+
 - Meghana Karri
 - Shrushti Gawade
 - Sourabh
@@ -33,9 +34,12 @@ Reviewed the project tracker, updated outstanding issues, and accurately categor
  
 <details>
 <summary>Meeting - 04/09/2025</summary>
- 
+### Date & Time:  
+ Wednesday - 5 PM PST - Pacific Time (USA)
+
  
 ### Attendees:  
+
 - Meghana Karri
 - Shrushti Gawade
 
