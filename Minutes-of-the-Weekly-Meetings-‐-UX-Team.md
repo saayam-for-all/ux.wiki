@@ -12,14 +12,13 @@ This section documents the UX team’s work, design decisions, and collaboration
 <details>
 <summary>Meeting - 03/25/2025</summary>
  
-### Date & Time:  
- Tuesday (BiWeekly) - 2 PM PST - Pacific Time (USA)
+### Date & Time:Tuesday (BiWeekly) - 2 PM PST - Pacific Time (USA)
 
  
 ### Attendees:  
 
 - Shrushti Gawade
--  Meghana Karri
+-  Meghana Karri
 - Sourabh
 - Akshata
 - Sakshi
@@ -34,14 +33,14 @@ Reviewed the project tracker, updated outstanding issues, and accurately categor
  
 <details>
 <summary>Meeting - 04/09/2025</summary>
-### Date & Time:  
- Wednesday - 5 PM PST - Pacific Time (USA)
+
+### Date & Time:Wednesday - 5 PM PST - Pacific Time (USA)
 
  
 ### Attendees:  
 
 - Shrushti Gawade
--  Meghana Karri
+-  Meghana Karri
 
 
 ### Topics Discussed:  
