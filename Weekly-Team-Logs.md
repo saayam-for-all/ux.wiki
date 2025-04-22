@@ -9,12 +9,11 @@ Please use the link below to access the shared Google Sheet for logging your wee
 
 ## Instructions for Filling Out the Sheet
 
-### 1. Locate Your Row
-- Find your name under the **Team Member** column.
-- If your name isn’t listed, reach out to the team lead to have it added.
+### 1. Update Your Row
+- Add your name under the **Team Member** column.
 
 ### 2. Weekly Update Entry
-- Use the **Week** column (e.g., `Week 1`, `Week 2`) to log your updates.
+- Use the **Week** column (e.g., `April 15 - April 21`) to log your updates.
 - Fill in the **Tasks Completed** column using clear bullet points or concise phrases.
 
 ### 3. Hours Spent
@@ -28,7 +27,7 @@ Please use the link below to access the shared Google Sheet for logging your wee
 - Mention if you need help from teammates, mentors, or instructors.
 
 ### 6. Submit By End of Week
-- 🕒 Please complete your log by **Sunday 11:59 PM** each week.
+- 🕒 Please complete your log by **Tuesday 11:59 PM** each week.
 
 ---
 
