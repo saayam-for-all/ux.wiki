@@ -24,7 +24,7 @@ This section documents the UX team’s work, design decisions, and collaboration
 
 ### Items in progress:
 - ux #1: EPIC: Create mockups for Profile page
-- ux #31: Banner Redesign
+- ux #31: Banner Redesign (assigned to Achyut)
 
 ### Items in to-do:
 - ux #15: Create an Animated Snippets for Saayam MVP Homepage
