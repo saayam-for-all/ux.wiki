@@ -8,7 +8,30 @@ This section documents the UX team’s work, design decisions, and collaboration
 ## Table of Contents  
 - Team meetings are scheduled on Tuesday at 2 PM PST.    
 ---
- 
+<details>
+<summary>Meeting - 08/26/2025</summary>
+
+### Date & Time:Tuesday (BiWeekly) - 2 PM PST - Pacific Time (USA)
+
+### Attendees:  
+
+- Devansh Kohli
+- Meghana Karri
+- Achyut Khanpara
+
+### Items moved to completed:
+- All 0.5 MVP-related tasks
+
+### Items in progress:
+- ux #1: EPIC: Create mockups for Profile page
+- ux #31: Banner Redesign
+
+### Items in to-do:
+- ux #15: Create an Animated Snippets for Saayam MVP Homepage
+- ux #29: Explore Layout Options for Ad Integration in Desktop Mockups (0.8 MVP)
+
+</details>
+
 <details>
 <summary>Meeting - 03/25/2025</summary>
  
