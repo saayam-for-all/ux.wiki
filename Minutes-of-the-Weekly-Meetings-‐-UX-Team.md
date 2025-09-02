@@ -32,6 +32,8 @@ All action items below refer to 1.0 MVP release
 - Could potentially gameify ads, as that increases retention and therefore income
 - Need to also introduce ads on mobile app (AdMob or something similar)
 
+
+
 2nd Priority: Mobile and Web Mockups - 
 https://github.com/saayam-for-all/ux/wiki/Mobile-and-Web-Mockups
 - Should organize the table in above link in order of how the end user will interact with the website/app
@@ -41,14 +43,17 @@ https://github.com/saayam-for-all/ux/wiki/Mobile-and-Web-Mockups
 - Dashboard: We need to finalize beneficiary and volunteer dashboards (all others lower priority) https://github.com/saayam-for-all/docs/wiki/Application-groups,-their-privileges-and-dashboards
 
 
+
 3rd Priority: Help Request - 
 - Creating help requests, we need UI for document upload. Users should be able to upload up to 5 attachments (docs or pics)
 - Users should also be able to record their voice to create help request.
 
 
+
 4th Priority: All Other Pages -
 - Finalize all other pages
 - Next to users’ names on the website, there should be icons for email, text, phone, and video call
+
 
 5th Priority: Marketplace -
 - Idea similar to facebook, a marketplace integrated into Saayam for all
