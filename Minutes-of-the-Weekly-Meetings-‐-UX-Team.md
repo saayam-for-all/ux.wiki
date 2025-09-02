@@ -27,8 +27,8 @@ All action items below refer to 1.0 MVP release
 1st Priority: Ad Integration -
 - Currently we have some ads on webapp, used Google AdSense.
 - Need to add more as a way to earn passive income
-- - No inappropriate content
-- - Does not interfere with content on website
+  - No inappropriate content
+  - Does not interfere with content on website
 - Could potentially gameify ads, as that increases retention and therefore income
 - Need to also introduce ads on mobile app (AdMob or something similar)
 
