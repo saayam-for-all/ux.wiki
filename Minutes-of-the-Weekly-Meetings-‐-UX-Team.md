@@ -6,8 +6,37 @@ This section documents the UX team’s work, design decisions, and collaboration
 ---
  
 ## Table of Contents  
-- Team meetings are scheduled on Tuesday at 2 PM PST.    
+- Team meetings are scheduled on Tuesday at 2 PM PST.
 ---
+<details>
+<summary>Meeting - 09/23/2025</summary>
+
+### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
+
+### Attendees:  
+
+- Devansh
+- Jayshree
+- Urmik
+- Rao
+
+### Meeting Minutes:
+
+All action items below refer to 1.0 MVP release - 
+
+- Goal is to go through every single page and come up with a list of things that we can improve for 1.0 MVP.
+- Prioritize WebApp, but UX elements of WebApp and MobileApp should be the same functionally - update mockups on GitHub.
+
+Priority: Dashboards, Notifications
+
+Some things already noted:
+- Sign-up page does not say which fields are required and which are not (red asterisks)
+- Notifications page needs to be paginated
+- Breadcrumb designs needed everywhere
+
+</details>
+
+
 <details>
 <summary>Meeting - 09/02/2025</summary>
 
