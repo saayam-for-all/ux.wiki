@@ -9,6 +9,31 @@ This section documents the UX team’s work, design decisions, and collaboration
 - Team meetings are scheduled on Tuesday at 2 PM PST.
 ---
 <details>
+<summary>Meeting - 09/30/2025</summary>
+
+### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
+
+### Attendees:  
+
+- Devansh
+- Jayshree
+- Meghana
+- Rao
+
+### Meeting Minutes:
+
+All action items below refer to 1.0 MVP release - 
+- Sign up page: Allow users to know what is required and what is not. Since all fields are req, mention on top "All fields required". This informational message will be paired with an error code 1-999.
+- Password reset: Same issue as above, here red asterisk (*) acceptable. "Submit" button should be renamed to "Reset", and the back/cancel button should be next to the reset button.
+- All error codes need to be logically assigned
+- Need to create 1.0 MVP mockups page and populate with mockups/screenshots. Do this for all pages in order of how the user will interact with them.
+- Contact Product owners of each page and let them know of these changes/suggestions.
+
+</details>
+
+
+
+<details>
 <summary>Meeting - 09/23/2025</summary>
 
 ### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
