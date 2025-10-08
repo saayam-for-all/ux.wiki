@@ -9,6 +9,26 @@ This section documents the UX team’s work, design decisions, and collaboration
 - Team meetings are scheduled on Tuesday at 2 PM PST.
 ---
 <details>
+<summary>Meeting - 10/07/2025</summary>
+
+### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
+
+### Attendees:  
+
+- Devansh
+- Vinay
+- Meghana
+
+### Meeting Minutes:
+
+Discussed proress on action items for 1.0 MVP release.
+- Meghana handling sign up page and reset passwords page
+- Dashboards - talk to Rao about edits and contact product managers
+
+</details>
+
+
+<details>
 <summary>Meeting - 09/30/2025</summary>
 
 ### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
