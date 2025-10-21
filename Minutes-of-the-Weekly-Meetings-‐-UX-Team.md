@@ -8,6 +8,53 @@ This section documents the UX team’s work, design decisions, and collaboration
 ## Table of Contents  
 - Team meetings are scheduled on Tuesday at 2 PM PST.
 ---
+
+<details>
+<summary>Meeting - 10/14/2025</summary>
+
+### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
+
+### Attendees:  
+
+- Rao
+- Meghana
+
+### Meeting Minutes:
+
+Hi everyone,
+Sharing updates on our meeting from this week, as well as Rao's scrum call earlier today. Here are some action items: 
+### **Prod Wiki Page – 1.0 MVP Support**
+
+#### **Action Items**
+1. **Add Role Columns in Prod Wiki Page**
+   * Check with the **Product Manager** and add columns for:
+     * **UX Engineer**
+     * **UI Engineer**
+     * **QA Engineer**
+   * All three roles will be marked as **responsible** for their respective sections.
+
+2. **Sign-Off Accountability**
+   * For each **page** and **feature**, assign and record the individuals responsible for **final sign-off**.
+
+1. **Volunteer Dashboard**
+   * Display **only managed requests** (requests where the user is a **Lead Volunteer** or **Helping Volunteer**).
+   * **Remove** the “Become a Volunteer” button.
+
+2. **Page Naming Convention**
+   * Ensure **consistent naming** across all pages following **standard conventions**.
+3. **Beneficiary Dashboard**
+   * Access limited to **general users** of the application.
+4. **Application Groups Page**
+   * Refer to **Saayam GitHub repository** for the detailed **breakdown of application groups**.
+5. **Profile Page – User Preferences**
+   * Fix the **UI component** for **First Language Preferences**:
+    * “English” option is currently **not getting selected** — needs resolution.
+6. **Beneficiary Dashboard – Request Tables**
+   * Under **My Requests** and **Others’ Requests**, add a new **“On Behalf Of”** column in the table.
+   * Include a **“Request”** column as well for better clarity.
+
+</details>
+
 <details>
 <summary>Meeting - 10/07/2025</summary>
 
