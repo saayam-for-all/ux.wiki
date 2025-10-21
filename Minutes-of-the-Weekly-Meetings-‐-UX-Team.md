@@ -10,6 +10,20 @@ This section documents the UX team’s work, design decisions, and collaboration
 ---
 
 <details>
+<summary>Meeting - 10/21/2025</summary>
+
+### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
+
+### Attendees:  
+
+- 
+- Devansh
+
+### Meeting Minutes:
+
+</details>
+
+<details>
 <summary>Meeting - 10/14/2025</summary>
 
 ### Date & Time: Tuesday (Weekly) - 2 PM PST - Pacific Time (USA)
