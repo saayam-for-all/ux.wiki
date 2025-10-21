@@ -16,10 +16,16 @@ This section documents the UX team’s work, design decisions, and collaboration
 
 ### Attendees:  
 
-- 
-- Devansh
+- Rao
+- Devansh Kohli
+- Aditi Shrivastava
+- Pranitha P
+- Saikiran Poosa
+- Vedant Brahmbhatt
 
 ### Meeting Minutes:
+
+
 
 </details>
 
