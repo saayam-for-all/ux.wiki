@@ -25,7 +25,7 @@ This section documents the UX team’s work, design decisions, and collaboration
 
 ### Meeting Minutes:
 
-# Dashboards
+#### Dashboards
 - Mockups of all dashboards needed.
 - Status checkbox on dashboards should have the option to select 'all' as well as the others, and there should be an indication on which status filters have been set. The status column is redundant and should only appear if 'all' is selected
 - Type in the column should be in-person or remote
