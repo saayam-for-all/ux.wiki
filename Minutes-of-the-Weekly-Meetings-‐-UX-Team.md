@@ -32,15 +32,15 @@ This section documents the UX team’s work, design decisions, and collaboration
 - For super admin/admin/stewards, the dashboard should have the title 'All Requests', not 'My Requests'
 - Remove pagination and introduce magic scrolling (rows appear as we scroll)
 
-# Create Help Request Page
+#### Create Help Request Page
 - Add voice recording/transcribing functionality for description. Users should be able to listen back to what they recorded and re-record if necessary. Mockup needed (Mic icon or something similar to WhatsApp voice notes)
 - Add upload functionality, users should be able to upload up to 5 documents/pictures to support the request. They must also be able to remove them if needed. Mockup needed (Paper clip or something similar to Gmail)
 
-# Search Feature
+#### Search Feature
 - Users should be able to search throughout the Saayam website, for anything they may need (volunteer names, settings, etc.) (similar to Reddit)
 - Mockup needed.
 
-# Group Forums
+#### Group Forums
 - Users are able to join common forums so that everyone in the forum is able to see that help request/post.
 - Mockup needed.
 
